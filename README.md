@@ -8,7 +8,7 @@ Start by removing one "peg" (pegs are represented by letters) to leave an empty 
 
 The fewer pegs left, the better! Can you leave only one?
 
-768 bytes in size. Loads into address $0300.
+768 bytes (3/4 of a K). Loads into address $0300.
 
 ## Files in the Repo:
 
